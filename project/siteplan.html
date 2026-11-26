@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layer Hen Hub | Website Site Plan</title>
+    <meta
+      name="description"
+      content="Site plan for Layer Hen Hub, an information website for small-scale layer chicken farmers in Zimbabwe: site name, purpose, scenarios, colour scheme, typography and wireframes."
+    />
+    <meta name="author" content="Rufaro Chirume" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@500;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/siteplan.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#name" class="brand">
+          <span class="brand-name">Layer Hen</span>
+          <span class="brand-sub">Hub</span>
+        </a>
+        <nav class="toc" aria-label="Site plan sections">
+          <ul>
+            <li><a href="#name">Name</a></li>
+            <li><a href="#purpose">Purpose</a></li>
+            <li><a href="#scenarios">Scenarios</a></li>
+            <li><a href="#colors">Colours</a></li>
+            <li><a href="#typography">Typography</a></li>
+            <li><a href="#wireframe">Wireframe</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">WDD 231 Website Project &middot; Site Plan</p>
+        <h1>Layer Hen Hub</h1>
+        <p class="tagline">Healthy hens, more eggs, better income.</p>
+      </div>
+    </div>
+
+    <main>
+      <div class="three-col">
+      <section id="name" class="card">
+        <h2>Site Name</h2>
+        <p class="big-name">Layer Hen Hub</p>
+        <ul>
+          <li>
+            The name tells visitors exactly what the site is about: layer hens,
+            the chickens kept for egg production. The word &ldquo;Hub&rdquo;
+            shows that it is one central place for breed, feeding, health and
+            flock-planning information.
+          </li>
+          <li>
+            It is short, easy to remember and easy to say, which helps
+            farmers share it by word of mouth and on WhatsApp groups.
+          </li>
+        </ul>
+        <p><strong>Optional domain:</strong> layerhenhub.co.zw</p>
+      </section>
+
+      <section id="purpose" class="card">
+        <h2>Site Purpose</h2>
+        <p>
+          Layer Hen Hub is an information site for beginner and small-scale
+          egg farmers in Zimbabwe. It gathers practical, easy-to-follow advice
+          in one place so farmers can start and manage a healthy, productive
+          flock.
+        </p>
+        <ul>
+          <li>
+            <strong>Home:</strong> an introduction to keeping layers, quick
+            egg-production facts, a featured breed that changes on each visit,
+            and the current Harare weather with heat-stress tips from a remote
+            weather API.
+          </li>
+          <li>
+            <strong>Breeds &amp; Care Directory:</strong> cards built from a
+            JSON file covering layer breeds, feeds, vaccines and housing. Each
+            card opens a modal with full details, and visitors can filter by
+            category.
+          </li>
+          <li>
+            <strong>Farm Planner:</strong> a step-by-step guide to starting a
+            flock and a form to request a starter-flock consultation. The
+            visitor's flock size is saved in localStorage to personalise
+            later visits.
+          </li>
+        </ul>
+      </section>
+
+      <section id="scenarios" class="card">
+        <h2>Scenarios</h2>
+        <p>
+          The target audience is new and small-scale farmers, families keeping
+          backyard hens, and people who want to start an egg business. These
+          are questions they might ask when they visit the site:
+        </p>
+        <ol>
+          <li>Which layer breed lays the most eggs in Zimbabwe's climate?</li>
+          <li>What should I feed my hens at each stage, from chick to layer?</li>
+          <li>Which vaccines do my chickens need, and when should they get them?</li>
+          <li>How much space and equipment do I need to start with 50 hens?</li>
+          <li>Why have my hens stopped laying during the hot season?</li>
+          <li>How can I contact someone for help planning my first flock?</li>
+        </ol>
+      </section>
+      </div>
+
+      <section id="colors" class="card">
+        <h2>Colour Scheme</h2>
+        <p>
+          A calm, modern farm palette: soft slate grey for a clean,
+          professional frame, warm yolk gold that brings out the eggs and
+          chicks, and plenty of white and light grey so the content stays
+          bright and easy to read.
+        </p>
+        <div class="swatches">
+          <figure class="swatch">
+            <div class="chip chip-slate"></div>
+            <figcaption>
+              <strong>Slate Grey</strong><br>#565D66<br>
+              Header, navigation and footer background (with white text),
+              and table headings.
+            </figcaption>
+          </figure>
+          <figure class="swatch">
+            <div class="chip chip-yolk"></div>
+            <figcaption>
+              <strong>Yolk Gold</strong><br>#F9B20F<br>
+              Accents: buttons and the active navigation item (with charcoal
+              text), heading underlines and card borders.
+            </figcaption>
+          </figure>
+          <figure class="swatch">
+            <div class="chip chip-amber"></div>
+            <figcaption>
+              <strong>Deep Amber</strong><br>#A35200<br>
+              Hero headline, links and highlighted text on light backgrounds.
+            </figcaption>
+          </figure>
+          <figure class="swatch">
+            <div class="chip chip-mist"></div>
+            <figcaption>
+              <strong>Mist Grey</strong><br>#ECEEF1<br>
+              Hero band and section backgrounds; white (#FFFFFF) for cards.
+            </figcaption>
+          </figure>
+          <figure class="swatch">
+            <div class="chip chip-charcoal"></div>
+            <figcaption>
+              <strong>Charcoal</strong><br>#3A3F46<br>
+              Headings, paragraphs and body text.
+            </figcaption>
+          </figure>
+        </div>
+
+        <table>
+          <caption>Colour contrast checks (WebAIM, AA needs 4.5:1)</caption>
+          <thead>
+            <tr><th scope="col">Text / Background</th><th scope="col">Ratio</th><th scope="col">Result</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>White on Slate Grey</td><td>6.66:1</td><td>Pass</td></tr>
+            <tr><td>Charcoal on White</td><td>10.61:1</td><td>Pass</td></tr>
+            <tr><td>Charcoal on Mist Grey</td><td>9.13:1</td><td>Pass</td></tr>
+            <tr><td>Charcoal on Yolk Gold</td><td>5.76:1</td><td>Pass</td></tr>
+            <tr><td>Deep Amber on White</td><td>5.58:1</td><td>Pass</td></tr>
+            <tr><td>Deep Amber on Mist Grey</td><td>4.80:1</td><td>Pass</td></tr>
+          </tbody>
+        </table>
+        <p class="note">
+          Yolk Gold is never used for text on white (1.84:1) or on Slate Grey
+          (3.62:1). It is only used as a background, border or underline.
+        </p>
+      </section>
+
+      <section id="typography" class="card">
+        <h2>Typography</h2>
+        <div class="fonts">
+          <div class="font-sample">
+            <p class="font-name">Ubuntu (Google Fonts), medium 500 and bold 700</p>
+            <p class="sample-heading">Healthy Hens, More Eggs</p>
+            <p>
+              Used for the site name, page headings (h1&ndash;h3), card titles
+              and buttons. A friendly, rounded sans-serif that looks modern and
+              approachable.
+            </p>
+          </div>
+          <div class="font-sample">
+            <p class="font-name">Open Sans (Google Fonts), regular 400 and semi-bold 600</p>
+            <p class="sample-body">
+              Feed layers a balanced ration with enough calcium for strong
+              eggshells.
+            </p>
+            <p>
+              Used for body text, navigation links, form labels and inputs.
+              Clear and very readable on small phone screens.
+            </p>
+          </div>
+        </div>
+        <p class="note">Fallback fonts: Arial, sans-serif for both headings and body text.</p>
+      </section>
+
+      <section id="wireframe" class="card">
+        <h2>Wireframe: Home Page</h2>
+        <p>
+          Black and white wireframes of the home page layout on a mobile
+          screen and on a larger (tablet/desktop) screen.
+        </p>
+        <div class="wireframes">
+          <figure>
+            <img
+              src="images/wireframe-mobile.webp"
+              alt="Black and white mobile wireframe of the home page showing the header with logo and menu, a hero with a Get Started button, breed cards, care tips, feeding guide and a contact form"
+              width="1024"
+              height="1536"
+              loading="lazy"
+            />
+            <figcaption>Mobile view</figcaption>
+          </figure>
+          <figure>
+            <img
+              src="images/wireframe-large.webp"
+              alt="Black and white desktop wireframe of the home page showing the header with navigation, a hero section, four breed cards, care tips and feeding guide panels, testimonials, a contact form and the footer"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+            <figcaption>Larger view (tablet/desktop)</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Rufaro Chirume &middot; WDD 231 &middot; Layer Hen Hub Site Plan</p>
+    </footer>
+  </body>
+</html>
