@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harare Chamber of Commerce | Join</title>
+    <meta
+      name="description"
+      content="Apply for membership with the Harare Chamber of Commerce. Choose a Non-Profit, Bronze, Silver or Gold membership level."
+    />
+    <meta name="author" content="Rufaro Chirume" />
+
+    <!-- Facebook / Open Graph -->
+    <meta property="og:title" content="Harare Chamber of Commerce | Join" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Apply for membership with the Harare Chamber of Commerce. Choose a Non-Profit, Bronze, Silver or Gold membership level."
+    />
+    <meta
+      property="og:image"
+      content="https://ruffych594.github.io/wdd231/chamber/images/hero_small.jpg"
+    />
+    <meta
+      property="og:url"
+      content="https://ruffych594.github.io/wdd231/chamber/join.html"
+    />
+    <link rel="icon" href="images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="stylesheet" href="styles/small.css" />
+    <link rel="stylesheet" href="styles/larger.css" />
+    <link rel="stylesheet" href="styles/join.css" />
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/date.js" defer></script>
+    <script src="scripts/join.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img
+            src="images/logo.svg"
+            alt=""
+            width="56"
+            height="56"
+          />
+          <span class="brand-text">
+            <span class="brand-name">Harare</span>
+            <span class="brand-sub">Chamber of Commerce</span>
+          </span>
+        </a>
+        <button
+          id="menu-button"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        ></button>
+      </div>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Directory</a></li>
+          <li><a href="join.html" class="active" aria-current="page">Join</a></li>
+          <li><a href="discover.html">Discover</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Become a Member</h1>
+      <p class="intro">Grow your business with Harare's business community. Fill in the form below to apply.</p>
+
+      <div class="join-layout">
+        <form class="join-form" action="thankyou.html" method="get">
+          <label>First Name *
+            <input type="text" name="first" title="Enter your first name" autocomplete="given-name" required>
+          </label>
+
+          <label>Last Name *
+            <input type="text" name="last" title="Enter your last name" autocomplete="family-name" required>
+          </label>
+
+          <label>Organizational Title
+            <input type="text" name="orgtitle" title="At least 7 letters, hyphens or spaces only" autocomplete="organization-title" pattern="[A-Za-z\- ]{7,}">
+          </label>
+
+          <label>Email *
+            <input type="email" name="email" title="Enter a valid email address" autocomplete="email" placeholder="tendai@example.com" required>
+          </label>
+
+          <label>Mobile Phone *
+            <input type="tel" name="phone" title="Enter your mobile phone number" autocomplete="tel" required>
+          </label>
+
+          <label>Business / Organization Name *
+            <input type="text" name="business" title="Enter your business or organization name" autocomplete="organization" required>
+          </label>
+
+          <label>Membership Level *
+            <select name="membership" title="Choose a membership level" required>
+              <option value="" disabled selected>Select a level…</option>
+              <option value="np">NP Membership (Non-Profit, no fee)</option>
+              <option value="bronze">Bronze Membership</option>
+              <option value="silver">Silver Membership</option>
+              <option value="gold">Gold Membership</option>
+            </select>
+          </label>
+
+          <label>Business Description
+            <textarea name="description" title="Briefly describe your business or organization" rows="4"></textarea>
+          </label>
+
+          <input type="hidden" name="timestamp" id="timestamp">
+
+          <input type="submit" value="Submit Application" class="submit-btn">
+        </form>
+
+        <section class="levels" aria-label="Membership levels">
+          <article class="card np">
+            <h2>NP Membership</h2>
+            <p>For non-profit organizations. No fee.</p>
+            <button type="button" class="info-link" data-modal="np-modal">Learn More</button>
+          </article>
+          <article class="card bronze">
+            <h2>Bronze Membership</h2>
+            <p>A starter level for small businesses.</p>
+            <button type="button" class="info-link" data-modal="bronze-modal">Learn More</button>
+          </article>
+          <article class="card silver">
+            <h2>Silver Membership</h2>
+            <p>More exposure for growing businesses.</p>
+            <button type="button" class="info-link" data-modal="silver-modal">Learn More</button>
+          </article>
+          <article class="card gold">
+            <h2>Gold Membership</h2>
+            <p>Top visibility and premium benefits.</p>
+            <button type="button" class="info-link" data-modal="gold-modal">Learn More</button>
+          </article>
+        </section>
+      </div>
+
+      <dialog id="np-modal">
+        <h2>NP Membership Benefits</h2>
+        <p><strong>Fee:</strong> Free</p>
+        <ul>
+          <li>Listing in the chamber directory</li>
+          <li>Monthly chamber newsletter</li>
+          <li>Invitations to community networking events</li>
+        </ul>
+        <button type="button" class="close-btn">Close</button>
+      </dialog>
+
+      <dialog id="bronze-modal">
+        <h2>Bronze Membership Benefits</h2>
+        <p><strong>Fee:</strong> $50 per year</p>
+        <ul>
+          <li>All NP benefits</li>
+          <li>10% discount on chamber events</li>
+          <li>Access to quarterly business training workshops</li>
+        </ul>
+        <button type="button" class="close-btn">Close</button>
+      </dialog>
+
+      <dialog id="silver-modal">
+        <h2>Silver Membership Benefits</h2>
+        <p><strong>Fee:</strong> $120 per year</p>
+        <ul>
+          <li>All Bronze benefits</li>
+          <li>20% discount on chamber events</li>
+          <li>Chance of a spotlight position on the home page</li>
+          <li>One free advertisement in the newsletter each quarter</li>
+        </ul>
+        <button type="button" class="close-btn">Close</button>
+      </dialog>
+
+      <dialog id="gold-modal">
+        <h2>Gold Membership Benefits</h2>
+        <p><strong>Fee:</strong> $250 per year</p>
+        <ul>
+          <li>All Silver benefits</li>
+          <li>Priority spotlight position on the home page</li>
+          <li>Free entry to all chamber events and training</li>
+          <li>Featured banner advertising on the website</li>
+          <li>VIP invitations to the annual business awards</li>
+        </ul>
+        <button type="button" class="close-btn">Close</button>
+      </dialog>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <section class="footer-contact">
+          <h2>Harare Chamber of Commerce</h2>
+          <p>14 Samora Machel Avenue</p>
+          <p>Harare, Zimbabwe</p>
+          <p>
+            <a href="mailto:info@hararechamber.example"
+              >info@hararechamber.example</a
+            >
+          </p>
+          <p><a href="tel:+263242700100">+263 242 700 100</a></p>
+        </section>
+
+        <section class="footer-social" aria-label="Social media">
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener">
+            <img
+              src="images/facebook.svg"
+              alt="Facebook"
+              width="36"
+              height="36"
+              loading="lazy"
+            />
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener">
+            <img
+              src="images/youtube.svg"
+              alt="YouTube"
+              width="36"
+              height="36"
+              loading="lazy"
+            />
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">
+            <img
+              src="images/linkedin.svg"
+              alt="LinkedIn"
+              width="36"
+              height="36"
+              loading="lazy"
+            />
+          </a>
+        </section>
+
+        <section class="footer-dev">
+          <p>WDD 231</p>
+          <p>Rufaro Chirume</p>
+          <p>
+            &copy; <span id="current-year"></span> Harare Chamber of Commerce
+          </p>
+          <p id="last-modified"></p>
+        </section>
+      </div>
+    </footer>
+  </body>
+</html>
