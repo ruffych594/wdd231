@@ -1,0 +1,206 @@
+/* ===== Discover page only — loads after small.css and larger.css =====
+   Uses the site colour variables defined in small.css. */
+
+/* ---------- Visit message ---------- */
+.visit-message {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+  color: var(--dark);
+  background-color: var(--tint);
+  border-left: 6px solid var(--accent);
+  border-radius: 8px;
+}
+
+.visit-message[hidden] { display: none; }
+
+.visit-message p {
+  margin: 0;
+  font-weight: 600;
+}
+
+#close-visit {
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: var(--primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ---------- Cards ---------- */
+.places {
+  display: grid;
+  gap: 1.25rem;
+  /* Small screens (320px–640px): one card per row */
+  grid-template-areas:
+    "a"
+    "b"
+    "c"
+    "d"
+    "e"
+    "f"
+    "g"
+    "h";
+}
+
+.place-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgb(31 26 36 / 10%);
+}
+
+.place-card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.place-card figure {
+  margin: 0 0 0.75rem;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.place-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.place-card address {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary-light);
+}
+
+.place-card p {
+  flex-grow: 1;
+  margin: 0 0 1rem;
+}
+
+.learn-more {
+  align-self: flex-start;
+  justify-self: start;
+  min-height: 44px;
+  padding: 0.6rem 1.25rem;
+  font: inherit;
+  font-weight: 700;
+  color: var(--dark);
+  background-color: var(--accent);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.learn-more:hover,
+.learn-more:focus-visible {
+  color: #ffffff;
+  background-color: var(--primary);
+}
+
+/* ---------- Medium screens (641px–1024px) ---------- */
+@media (min-width: 641px) {
+  .places {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "a a"
+      "b c"
+      "d e"
+      "f f"
+      "g h";
+  }
+
+  /* Wide feature cards: image beside the text */
+  .place-card:nth-child(1),
+  .place-card:nth-child(6) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "title title"
+      "photo address"
+      "photo text"
+      "photo button";
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: 1.25rem;
+  }
+
+  .place-card:nth-child(1) h2,
+  .place-card:nth-child(6) h2 { grid-area: title; }
+
+  .place-card:nth-child(1) figure,
+  .place-card:nth-child(6) figure { grid-area: photo; margin: 0; }
+
+  .place-card:nth-child(1) address,
+  .place-card:nth-child(6) address { grid-area: address; }
+
+  .place-card:nth-child(1) p,
+  .place-card:nth-child(6) p { grid-area: text; }
+
+  .place-card:nth-child(1) .learn-more,
+  .place-card:nth-child(6) .learn-more { grid-area: button; }
+
+  /* Hover effect on images: larger screens only, not mobile */
+  .place-card img {
+    transition: transform 0.4s ease, filter 0.4s ease;
+  }
+
+  .place-card img:hover {
+    transform: scale(1.08);
+    filter: saturate(1.4) brightness(1.05);
+  }
+}
+
+/* ---------- Large screens (1025px and up) ---------- */
+@media (min-width: 1025px) {
+  .places {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "a a b c"
+      "d e f f"
+      "g g h h";
+  }
+
+  /* Different wide cards on large screens */
+  .place-card:nth-child(1),
+  .place-card:nth-child(6),
+  .place-card:nth-child(7),
+  .place-card:nth-child(8) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "title title"
+      "photo address"
+      "photo text"
+      "photo button";
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: 1.25rem;
+  }
+
+  .place-card:nth-child(7) h2,
+  .place-card:nth-child(8) h2 { grid-area: title; }
+
+  .place-card:nth-child(7) figure,
+  .place-card:nth-child(8) figure { grid-area: photo; margin: 0; }
+
+  .place-card:nth-child(7) address,
+  .place-card:nth-child(8) address { grid-area: address; }
+
+  .place-card:nth-child(7) p,
+  .place-card:nth-child(8) p { grid-area: text; }
+
+  .place-card:nth-child(7) .learn-more,
+  .place-card:nth-child(8) .learn-more { grid-area: button; }
+}
