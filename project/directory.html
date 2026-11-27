@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Breeds &amp; Care Directory | Chicken Layer Hen Hub</title>
+  <meta name="description" content="Compare layer breeds, feeds, vaccines and housing needs for egg farming in Zimbabwe. Filter by category and open full details.">
+  <meta name="author" content="Rufaro Chirume">
+  <meta name="theme-color" content="#0B6623">
+  <meta property="og:title" content="Breeds &amp; Care Directory | Chicken Layer Hen Hub">
+  <meta property="og:description" content="Layer breeds, feeds, vaccines and housing in one easy directory.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ruffych594.github.io/wdd231/project/directory.html">
+  <meta property="og:image" content="https://ruffych594.github.io/wdd231/project/images/logo.png">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/directory.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Chicken Layer Hen Hub home">
+        <img src="images/favicon.svg" alt="" width="48" height="48">
+        <span class="brand-text"><span class="brand-name">Chicken Layer</span><span class="brand-sub">Hen Hub</span></span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html" class="active" aria-current="page">Breeds &amp; Care</a></li>
+          <li><a href="planner.html">Farm Planner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <h1>Breeds &amp; Care Directory</h1>
+      <p>Everything a new layer farmer needs to compare: breeds, feeds for each stage, vaccines and housing. Choose a category, then open any card for full details.</p>
+    </div>
+
+    <div class="controls">
+      <div class="btn-group" role="group" aria-label="Filter by category">
+        <button type="button" class="chip-btn filter-btn" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="chip-btn filter-btn" data-filter="Breed" aria-pressed="false">Breeds</button>
+        <button type="button" class="chip-btn filter-btn" data-filter="Feed" aria-pressed="false">Feeds</button>
+        <button type="button" class="chip-btn filter-btn" data-filter="Vaccine" aria-pressed="false">Vaccines</button>
+        <button type="button" class="chip-btn filter-btn" data-filter="Housing" aria-pressed="false">Housing</button>
+      </div>
+      <div class="btn-group" role="group" aria-label="Choose layout">
+        <button type="button" class="chip-btn view-btn" data-view="grid" aria-pressed="true">Grid</button>
+        <button type="button" class="chip-btn view-btn" data-view="list" aria-pressed="false">List</button>
+      </div>
+    </div>
+
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+    <div id="items" class="items grid"></div>
+
+    <p class="note">Vaccine ages are general guides. Always follow your hatchery&rsquo;s programme and advice from a local vet or the Department of Veterinary Services.</p>
+  </main>
+
+  <dialog id="item-modal"></dialog>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-tagline">Fresh Eggs. Quality Poultry.</p>
+      <p>&copy; <span id="year">2026</span> Chicken Layer Hen Hub &middot; Rufaro Chirume &middot; WDD 231</p>
+      <p><a href="attributions.html">Attributions</a> &middot; <a href="siteplan.html">Site Plan</a> &middot; <a href="VIDEO-LINK-HERE">Video Demo</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chicken Layer Hen Hub | Egg Farming Guide for Zimbabwe</title>
+  <meta name="description" content="Fresh Eggs. Quality Poultry. Beginner-friendly guidance for small-scale and backyard egg farmers in Zimbabwe: layer breeds, feeding, health, and Harare heat-stress tips.">
+  <meta name="author" content="Rufaro Chirume">
+  <meta name="theme-color" content="#0B6623">
+  <meta property="og:title" content="Chicken Layer Hen Hub | Egg Farming Guide for Zimbabwe">
+  <meta property="og:description" content="Fresh Eggs. Quality Poultry. Practical layer-hen advice for Zimbabwean farmers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ruffych594.github.io/wdd231/project/">
+  <meta property="og:image" content="https://ruffych594.github.io/wdd231/project/images/hero-banner.webp">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Chicken Layer Hen Hub home">
+        <img src="images/favicon.svg" alt="" width="48" height="48">
+        <span class="brand-text"><span class="brand-name">Chicken Layer</span><span class="brand-sub">Hen Hub</span></span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="directory.html">Breeds &amp; Care</a></li>
+          <li><a href="planner.html">Farm Planner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <img class="hero-banner"
+        src="images/hero-banner.webp"
+        srcset="images/hero-banner-960.webp 960w, images/hero-banner.webp 1400w"
+        sizes="(min-width: 1100px) 1068px, calc(100vw - 2rem)"
+        alt="Chicken Layer Hen Hub banner: brown layer hens feeding at a trough in a clean, open-sided poultry house, with a tray of fresh eggs. Fresh Eggs. Quality Poultry. Healthy layer hens, fresh farm eggs, clean and hygienic poultry housing, reliable supply."
+        width="1400" height="788" fetchpriority="high">
+      <div class="hero-text">
+        <div>
+          <h1>Healthy hens, more eggs, better income</h1>
+          <p class="lead">Practical, beginner-friendly advice for small-scale and backyard layer farmers in Zimbabwe.</p>
+          <p id="greeting" class="greeting" aria-live="polite"></p>
+        </div>
+        <a href="planner.html" class="btn">Plan your flock</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="card" aria-labelledby="facts-title">
+      <h2 id="facts-title">Quick egg facts</h2>
+      <div class="facts">
+        <div class="fact"><p class="num">5&ndash;6</p><p>eggs a week from a healthy hybrid hen at peak lay</p></div>
+        <div class="fact"><p class="num">18&ndash;20</p><p>weeks old is when most hybrid layers start laying</p></div>
+        <div class="fact"><p class="num">120&nbsp;g</p><p>of layer mash per hen per day, roughly</p></div>
+        <div class="fact"><p class="num">25&nbsp;hrs</p><p>is about how long a hen takes to form one egg</p></div>
+      </div>
+    </section>
+
+    <div class="home-grid">
+      <section class="card" aria-labelledby="spotlight-title">
+        <h2 id="spotlight-title">Breed spotlight</h2>
+        <div id="spotlight"><p>Loading breed&hellip;</p></div>
+      </section>
+
+      <section class="card" aria-labelledby="weather-title">
+        <h2 id="weather-title">Harare weather &amp; heat stress</h2>
+        <div id="weather" class="weather"><p>Loading weather&hellip;</p></div>
+      </section>
+
+      <section class="card" aria-labelledby="tip-title">
+        <h2 id="tip-title">Today&rsquo;s farming tip</h2>
+        <p id="daily-tip" class="daily-tip"></p>
+      </section>
+
+      <section class="card" aria-labelledby="why-title">
+        <h2 id="why-title">Why keep layers?</h2>
+        <img src="images/egg-tray.webp" alt="A full tray of fresh brown eggs in front of a layer house with hens and red feeders, under the Chicken Layer Hen Hub logo and the words Fresh Eggs. Quality Poultry." width="900" height="507" loading="lazy">
+        <p>Eggs sell every day, need little land and give families a steady source of protein. With the right breed, feed and care, even a flock of 50 hens can bring in regular income.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-tagline">Fresh Eggs. Quality Poultry.</p>
+      <p>&copy; <span id="year">2026</span> Chicken Layer Hen Hub &middot; Rufaro Chirume &middot; WDD 231</p>
+      <p><a href="attributions.html">Attributions</a> &middot; <a href="siteplan.html">Site Plan</a> &middot; <a href="VIDEO-LINK-HERE">Video Demo</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>

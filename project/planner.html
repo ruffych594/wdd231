@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm Planner &amp; Contact | Chicken Layer Hen Hub</title>
+  <meta name="description" content="Step-by-step guide to starting a layer flock in Zimbabwe, a flock needs calculator, and a form to request a starter-flock consultation.">
+  <meta name="author" content="Rufaro Chirume">
+  <meta name="theme-color" content="#0B6623">
+  <meta property="og:title" content="Farm Planner &amp; Contact | Chicken Layer Hen Hub">
+  <meta property="og:description" content="Plan housing, feed and water for your first layer flock.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ruffych594.github.io/wdd231/project/planner.html">
+  <meta property="og:image" content="https://ruffych594.github.io/wdd231/project/images/layer-house.webp">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+  <script type="module" src="scripts/planner.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand" aria-label="Chicken Layer Hen Hub home">
+        <img src="images/favicon.svg" alt="" width="48" height="48">
+        <span class="brand-text"><span class="brand-name">Chicken Layer</span><span class="brand-sub">Hen Hub</span></span>
+      </a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Breeds &amp; Care</a></li>
+          <li><a href="planner.html" class="active" aria-current="page">Farm Planner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-intro">
+      <h1>Farm Planner &amp; Contact</h1>
+      <p>Follow these four steps to start a healthy flock, work out what your flock needs, then ask us for help.</p>
+    </div>
+
+    <figure class="feature-figure">
+      <img src="images/layer-house.webp" srcset="images/layer-house-960.webp 960w, images/layer-house.webp 1400w" sizes="(min-width: 1100px) 1068px, calc(100vw - 2rem)" alt="A modern layer house with mesh sides, rows of nest boxes, red hanging feeders and drinkers, and brown hens on deep litter. Labels read: naturally ventilated with mesh sides, nesting boxes, hanging feeders, automatic drinkers." width="1400" height="788" fetchpriority="high">
+      <figcaption>A well-run layer house: mesh sides for airflow, nest boxes along the wall, hanging feeders and automatic drinkers.</figcaption>
+    </figure>
+
+    <div class="planner-layout">
+      <section class="card" aria-labelledby="steps-title">
+        <h2 id="steps-title">Start your flock in four steps</h2>
+        <ol class="steps">
+          <li>
+            <h3>Housing</h3>
+            <p>Build a deep-litter house running east to west so the sun stays off the long walls. Allow about 4 hens per square metre, open mesh sides for airflow, a raised floor that stays dry, and a footbath at the door.</p>
+          </li>
+          <li>
+            <h3>Feeding schedule</h3>
+            <p>Chick starter from day 1 to 6 weeks, grower mash to about 16 weeks, pre-lay until the first eggs, then layer mash. Feed early morning and late afternoon, and never let clean water run out.</p>
+          </li>
+          <li>
+            <h3>The laying cycle</h3>
+            <p>Hybrids start at about 18&ndash;20 weeks, reach peak lay a few weeks later, and lay well until about 72&ndash;80 weeks. Plan to sell spent hens and restock so your egg supply never stops.</p>
+          </li>
+          <li>
+            <h3>Egg handling</h3>
+            <p>Collect eggs at least twice a day, set aside cracked and dirty ones, store them pointed end down in a cool place, and sell them within two to three weeks.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="card" aria-labelledby="calc-title">
+        <h2 id="calc-title">Flock needs calculator</h2>
+        <form id="flock-form" class="calc-form">
+          <label for="flock-size">How many hens do you keep or plan to keep?</label>
+          <div class="inline-row">
+            <input type="number" id="flock-size" min="1" max="10000" required>
+            <button type="submit" class="btn">Calculate</button>
+          </div>
+        </form>
+        <div id="flock-needs" aria-live="polite"></div>
+        <p class="note">Rough guides for hybrid layers. Your numbers are saved on this device so we can greet you next time.</p>
+      </section>
+    </div>
+
+    <section class="card" id="contact" aria-labelledby="form-title">
+      <h2 id="form-title">Request a consultation or join our mailing list</h2>
+      <form class="form" action="thankyou.html" method="get">
+        <div class="form-row">
+          <label>First name *
+            <input type="text" name="first" autocomplete="given-name" required minlength="2">
+          </label>
+          <label>Last name *
+            <input type="text" name="last" autocomplete="family-name" required minlength="2">
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Email *
+            <input type="email" name="email" autocomplete="email" required placeholder="name@example.com">
+          </label>
+          <label>Mobile number *
+            <input type="tel" name="phone" autocomplete="tel" required pattern="(\+263|0)7[0-9]{8}" placeholder="0771234567" title="Zimbabwe mobile number, e.g. 0771234567 or +263771234567">
+          </label>
+        </div>
+        <div class="form-row">
+          <label>Province *
+            <select name="province" required>
+              <option value="">Choose a province</option>
+              <option>Harare</option>
+              <option>Bulawayo</option>
+              <option>Manicaland</option>
+              <option>Mashonaland Central</option>
+              <option>Mashonaland East</option>
+              <option>Mashonaland West</option>
+              <option>Masvingo</option>
+              <option>Matabeleland North</option>
+              <option>Matabeleland South</option>
+              <option>Midlands</option>
+            </select>
+          </label>
+          <label>Flock size (hens)
+            <input type="number" name="flock" id="flock" min="0" max="10000">
+          </label>
+        </div>
+        <fieldset>
+          <legend>I would like to *</legend>
+          <label class="radio"><input type="radio" name="request" value="consultation" required> Request a starter-flock consultation</label>
+          <label class="radio"><input type="radio" name="request" value="mailing"> Join the farmers&rsquo; mailing list</label>
+        </fieldset>
+        <label>Experience
+          <select name="experience">
+            <option value="Just starting">Just starting</option>
+            <option value="Under 1 year">Under 1 year</option>
+            <option value="1 to 3 years">1 to 3 years</option>
+            <option value="Over 3 years">Over 3 years</option>
+          </select>
+        </label>
+        <label>Questions or details
+          <textarea name="message" rows="4" maxlength="500"></textarea>
+        </label>
+        <input type="hidden" name="timestamp" id="timestamp">
+        <button type="submit" class="btn">Send request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-tagline">Fresh Eggs. Quality Poultry.</p>
+      <p>&copy; <span id="year">2026</span> Chicken Layer Hen Hub &middot; Rufaro Chirume &middot; WDD 231</p>
+      <p><a href="attributions.html">Attributions</a> &middot; <a href="siteplan.html">Site Plan</a> &middot; <a href="VIDEO-LINK-HERE">Video Demo</a></p>
+      <p>Last modified: <span id="last-modified"></span></p>
+    </div>
+  </footer>
+</body>
+</html>
